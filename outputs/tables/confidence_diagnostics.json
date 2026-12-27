@@ -1,0 +1,9 @@
+{
+  "claims": 2652,
+  "brier_score": 0.19400402766470587,
+  "ece": 0.02364231523378584,
+  "high_confidence_cutoff": 0.8,
+  "high_confidence_claims": 493,
+  "unsupported_among_high_confidence": 50,
+  "unsupported_rate_high_confidence": 0.10141987829614604
+}
