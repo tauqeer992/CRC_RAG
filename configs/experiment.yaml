@@ -1,0 +1,26 @@
+project:
+  name: "Conformal Risk Control for RAG Factuality"
+  seed: 42
+
+data:
+  traces_path: "data/sample_rag_traces.json"
+  calibration_fraction: 0.5
+  include_shifted_domain: false
+
+uq:
+  # Options: self_consistency, norm_logprob, nli_entailment, hybrid_mean
+  method: "hybrid_mean"
+  weights:
+    self_consistency: 0.4
+    norm_logprob: 0.2
+    nli_entailment: 0.4
+
+conformal:
+  target_alphas: [0.05, 0.10, 0.15, 0.20, 0.25]
+  grid_resolution: 200
+  loss_bound: 1.0
+  online_step_size: 0.02
+
+outputs:
+  plots_dir: "outputs/plots"
+  tables_dir: "outputs/tables"

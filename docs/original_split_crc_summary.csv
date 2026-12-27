@@ -1,0 +1,6 @@
+Target Risk (alpha),CRC Threshold (lambda_hat),CRC Empirical Risk,CRC Fact Recall,Risk Controlled?,Naive Threshold (1-alpha),Naive Empirical Risk,Naive Fact Recall
+0.05,0.809,0.0711,0.2826,False,0.95,0.0067,0.0503
+0.1,0.7638,0.113,0.381,False,0.9,0.007,0.1248
+0.15,0.7236,0.159,0.4692,False,0.85,0.0296,0.2111
+0.2,0.6382,0.1974,0.6358,True,0.8,0.0789,0.306
+0.25,0.5528,0.2464,0.7496,True,0.75,0.1363,0.4204
