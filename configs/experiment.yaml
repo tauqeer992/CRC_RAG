@@ -3,7 +3,7 @@ project:
   seed: 42
 
 data:
-  traces_path: "data/sample_rag_traces.json"
+  traces_path: "data/hotpotqa_rag_traces.json"
   calibration_fraction: 0.5
   include_shifted_domain: false
 
